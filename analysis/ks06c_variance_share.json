@@ -1,0 +1,14 @@
+{
+  "gpt-4o-mini": {
+    "n": 2592,
+    "total_variance": 1272.9753299348497,
+    "between_scenario_variance": 1205.120427995054,
+    "between_scenario_share": 0.9466958232856967
+  },
+  "qwen3-8b": {
+    "n": 2592,
+    "total_variance": 671.0280659011896,
+    "between_scenario_variance": 422.9919454986635,
+    "between_scenario_share": 0.6303640145521872
+  }
+}

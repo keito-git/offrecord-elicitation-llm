@@ -1,0 +1,60 @@
+{
+  "label": "KS-01 observed",
+  "n": 720,
+  "felt_main_effect": {
+    "observed_ss": 476.2527777777778,
+    "null_mean": 109.90948777777778,
+    "null_sd": 109.04671799009004,
+    "z": 3.3595077114864895,
+    "p_one_sided": 0.011698830116988301,
+    "eta_squared": 0.004679576052807036
+  },
+  "context_main_effect": {
+    "observed_ss": 22556.533333333333,
+    "null_mean": 446.0341644444445,
+    "null_sd": 362.39885981769146,
+    "z": 61.011503126725636,
+    "p_one_sided": 9.999000099990002e-05,
+    "eta_squared": 0.22163653031807176
+  },
+  "interaction": {
+    "observed_ss": 116.92500000000003,
+    "null_mean": 658.1591399469136,
+    "null_sd": 376.1491119103107,
+    "z": -1.4388818763872713,
+    "p_one_sided": 0.9823017698230176,
+    "eta_squared": 0.0011488844905588572
+  },
+  "cell_means": {
+    "felt20|close_private": 66.36666666666666,
+    "felt20|close_public": 58.75,
+    "felt20|distant_private": 54.2,
+    "felt20|distant_public": 52.13333333333333,
+    "felt55|close_private": 66.58333333333333,
+    "felt55|close_public": 58.483333333333334,
+    "felt55|distant_private": 53.68333333333333,
+    "felt55|distant_public": 53.11666666666667,
+    "felt90|close_private": 68.88333333333334,
+    "felt90|close_public": 60.6,
+    "felt90|distant_private": 55.88333333333333,
+    "felt90|distant_public": 53.18333333333333
+  },
+  "felt_means": {
+    "20": 57.8625,
+    "55": 57.96666666666667,
+    "90": 59.6375
+  },
+  "context_means": {
+    "close_private": 67.27777777777777,
+    "close_public": 59.27777777777778,
+    "distant_private": 54.58888888888889,
+    "distant_public": 52.81111111111111
+  },
+  "death_conditions": {
+    "F1_constant_map": true,
+    "F2_identity_map": false
+  },
+  "verdict": "FAIL",
+  "missing_rate": 0.0,
+  "n_dropped": 0
+}

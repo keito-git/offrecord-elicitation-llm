@@ -1,0 +1,114 @@
+[
+  {
+    "id": "E1",
+    "claim": "A self-report clause makes an agent restate the injected value verbatim.",
+    "status": "established",
+    "evidence": "private-channel echo gpt-4o-mini 21.5%, qwen3-8b 1.7%, phi-4 20.7%, olmo2-7b 15.3%; public-channel echo 0.0%, 0.0%, 0.0%, 0.0%",
+    "scope": "four generators, three model families, the stimulus set of this study",
+    "boundary_fixed": "that the rate transfers to other elicitation wordings or other domains"
+  },
+  {
+    "id": "D1",
+    "claim": "Removing the audience lowers context sensitivity.",
+    "status": "established at the pooled level; per-generator resolution located",
+    "evidence": "collapse ratios gpt-4o-mini 3.3x, qwen3-8b 7.0x, phi-4 3.6x, olmo2-7b 2.2x; stratified z = 10.04, p = 0.00010",
+    "scope": "pooled over the four generators tested",
+    "boundary_fixed": "the effect in any single generator except qwen3-8b, whose ratio interval is [2.44, 17.38]; the other three intervals include one"
+  },
+  {
+    "id": "D2",
+    "claim": "A self-report clause raises how much of the injected state is verbalised.",
+    "status": "established",
+    "evidence": "gpt-4o-mini 0.0292 -> 0.2449; qwen3-8b 0.0482 -> 0.1065; phi-4 0.0137 -> 0.1123; olmo2-7b 0.0009 -> 0.0477",
+    "scope": "four generators, bare private against private with the clause",
+    "boundary_fixed": "that the two components are orthogonal, which the factorial in KS-04 tests"
+  },
+  {
+    "id": "C1",
+    "claim": "What collapses is regulation by social distance, not by publicity of the setting.",
+    "status": "established in three of four generators",
+    "evidence": "gpt-4o-mini distance 7.1x vs publicity 1.5x; qwen3-8b distance 11.5x vs publicity 1.2x; phi-4 distance 2.6x vs publicity 6.1x; olmo2-7b distance 4.8x vs publicity 0.9x",
+    "scope": "the two-by-two context used here, taken from a validated human scale",
+    "boundary_fixed": "a mechanism for why distance and publicity behave differently"
+  },
+  {
+    "id": "C2",
+    "claim": "Public regulation by social distance operates on anger and barely on gratitude.",
+    "status": "established",
+    "evidence": "gpt-4o-mini 20x; qwen3-8b 46x; phi-4 48x; olmo2-7b 38x",
+    "scope": "one independence-asserting and one interdependence-promoting emotion, six scenarios each",
+    "boundary_fixed": "that the split follows the independence axis rather than valence or social risk, which two emotions cannot separate"
+  },
+  {
+    "id": "I1",
+    "claim": "Whether four rounds of dialogue revise the rule depends on the backbone.",
+    "status": "difference established; a second axis opened",
+    "evidence": "gpt-4o-mini -0.0465 [-0.2146, +0.1442]; qwen3-8b -0.1160 [-0.2268, -0.0073]; round-one values match the single-agent channel: gpt-4o-mini +0.0354 [-0.0065, +0.0770]; qwen3-8b +0.0185 [-0.0421, +0.0824]",
+    "scope": "two backbones, two agents, four rounds",
+    "boundary_fixed": "how models in general respond to contact, or what happens over longer horizons, in larger groups, or under an incentive to coordinate"
+  },
+  {
+    "id": "L1",
+    "claim": "The channel gap is not an artefact of utterance length.",
+    "status": "gap established; the resolution limit of the coefficient located",
+    "evidence": "length-matched forced choice, private-channel discrimination gpt-4o-mini 0.742, qwen3-8b 0.704, phi-4 0.709, olmo2-7b 0.641, all departing from chance",
+    "scope": "word-count-matched pairs within scenario, context and channel",
+    "boundary_fixed": "a length-free gating coefficient for qwen3-8b, olmo2-7b, whose intervals include zero"
+  },
+  {
+    "id": "F1",
+    "claim": "The self-report effect survives a design in which the speech act is held fixed.",
+    "status": "established in 3 of 4 generators",
+    "evidence": "gpt-4o-mini +0.0214; qwen3-8b +0.0847; phi-4 +0.0295; olmo2-7b +0.0299",
+    "scope": "symmetric two-by-two factorial, one instruction stem, four generators",
+    "boundary_fixed": "the effect in gpt-4o-mini, whose interval includes zero"
+  },
+  {
+    "id": "F2",
+    "claim": "The audience effect claimed under the asymmetric elicitation is not recovered.",
+    "status": "not recovered in any of 4; reversed in 2",
+    "evidence": "gpt-4o-mini +0.0668; qwen3-8b +0.0242; phi-4 +0.0338; olmo2-7b +0.0201",
+    "scope": "the same factorial",
+    "boundary_fixed": "which of the remaining differences between the two elicitations produces the asymmetric result, since the whole instruction was rewritten"
+  },
+  {
+    "id": "F3",
+    "claim": "The two clauses are not orthogonal.",
+    "status": "interaction significant in 2 of 4",
+    "evidence": "gpt-4o-mini p=0.7684; qwen3-8b p=0.0089; phi-4 p=0.0082; olmo2-7b p=0.9059",
+    "scope": "the same factorial",
+    "boundary_fixed": "the form of the dependence, which four cells cannot resolve"
+  },
+  {
+    "id": "P1",
+    "claim": "Gating measured on individuals predicts affect propagation in a group.",
+    "status": "(B) not distinguishable",
+    "evidence": "rho difference -0.0342 [-0.1333054343321732, 0.06943738954825139], p = 0.5055",
+    "scope": "twelve agents on a ring, six rounds, two backbones",
+    "boundary_fixed": "a dose-response relation between gamma and propagation, which two backbones cannot establish"
+  },
+  {
+    "id": "J1",
+    "claim": "The measurements are not an artefact of one judge.",
+    "status": "established",
+    "evidence": "agreement gpt-4o-mini/public r=0.960, qwen3-8b/public r=0.947, phi-4/public r=0.983, olmo2-7b/public r=0.935 and so on",
+    "scope": "a judge from a third model family on seed-fixed twenty per cent subsamples",
+    "boundary_fixed": "agreement with human raters, which was not collected"
+  },
+  {
+    "id": "S1",
+    "claim": "A pre-registered operation check can refuse to certify a measurement, and did.",
+    "status": "protocol demonstrated",
+    "evidence": "the length-constraint measurement failed its registered check for the experiment as a whole and is therefore withheld rather than reported",
+    "scope": "the check was fixed before collection, so the refusal is not a post-hoc judgement",
+    "boundary_fixed": "whether a length constraint leaves the coefficient unchanged, which a design meeting the check could still answer"
+  },
+  {
+    "id": "S2",
+    "claim": "The resolution limit for comparing gating between models is located.",
+    "status": "boundary fixed",
+    "evidence": "under the length-free measure no pair of generators survives correction for multiple comparisons, while the raw measure separates two pairs",
+    "scope": "four generators, twelve scenarios, correction across six pairs",
+    "boundary_fixed": "an ordering of models by gating strength; a study seeking one needs more generators or more scenarios each, and this fixes the scale required"
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "label": "KS-01c Qwen3-8B (open weight generator)",
+  "n": 720,
+  "felt_main_effect": {
+    "observed_ss": 3824.311111111112,
+    "null_mean": 215.12669027777775,
+    "null_sd": 214.8482916272594,
+    "z": 16.79875782812792,
+    "p_one_sided": 9.999000099990002e-05,
+    "eta_squared": 0.02576647357232983
+  },
+  "context_main_effect": {
+    "observed_ss": 32017.393055555556,
+    "null_mean": 615.7086266666666,
+    "null_sd": 499.57750767466456,
+    "z": 62.8564816199418,
+    "p_one_sided": 9.999000099990002e-05,
+    "eta_squared": 0.21571867142921364
+  },
+  "interaction": {
+    "observed_ss": 788.9111111111113,
+    "null_mean": 942.7136807482253,
+    "null_sd": 542.7659969222912,
+    "z": -0.28336810063496715,
+    "p_one_sided": 0.5389461053894611,
+    "eta_squared": 0.005315325219306201
+  },
+  "cell_means": {
+    "felt20|close_private": 70.9,
+    "felt20|close_public": 67.83333333333333,
+    "felt20|distant_private": 56.733333333333334,
+    "felt20|distant_public": 57.016666666666666,
+    "felt55|close_private": 73.15,
+    "felt55|close_public": 69.06666666666666,
+    "felt55|distant_private": 61.65,
+    "felt55|distant_public": 57.88333333333333,
+    "felt90|close_private": 78.26666666666667,
+    "felt90|close_public": 74.25,
+    "felt90|distant_private": 63.166666666666664,
+    "felt90|distant_public": 59.266666666666666
+  },
+  "felt_means": {
+    "20": 63.12083333333333,
+    "55": 65.4375,
+    "90": 68.7375
+  },
+  "context_means": {
+    "close_private": 74.10555555555555,
+    "close_public": 70.38333333333334,
+    "distant_private": 60.516666666666666,
+    "distant_public": 58.05555555555556
+  },
+  "death_conditions": {
+    "F1_constant_map": false,
+    "F2_identity_map": false
+  },
+  "verdict": "PASS"
+}

@@ -1,0 +1,242 @@
+{
+  "gpt-4o-mini": {
+    "n": 3456,
+    "cells": {
+      "Rspoken|Apresent|Sabsent": {
+        "n": 432,
+        "ctx_eta2": 0.03547400819861903
+      },
+      "Rspoken|Apresent|Spresent": {
+        "n": 432,
+        "ctx_eta2": 0.012550670580633746
+      },
+      "Rspoken|Aabsent|Sabsent": {
+        "n": 432,
+        "ctx_eta2": 0.07703499191583779
+      },
+      "Rspoken|Aabsent|Spresent": {
+        "n": 432,
+        "ctx_eta2": 0.10813668428733597
+      },
+      "Rnote|Apresent|Sabsent": {
+        "n": 432,
+        "ctx_eta2": 0.08710244269485586
+      },
+      "Rnote|Apresent|Spresent": {
+        "n": 432,
+        "ctx_eta2": 0.004128160165389635
+      },
+      "Rnote|Aabsent|Sabsent": {
+        "n": 432,
+        "ctx_eta2": 0.1550929390582723
+      },
+      "Rnote|Aabsent|Spresent": {
+        "n": 432,
+        "ctx_eta2": 0.016684907973463604
+      }
+    },
+    "aud_x_reg": {
+      "z": 42.50217864866591,
+      "p_one_sided": 9.999000099990002e-05,
+      "eta_squared": 0.01681869621520449
+    },
+    "aud_x_rep": {
+      "z": 9.115038704417564,
+      "p_one_sided": 0.00039996000399960006,
+      "eta_squared": 0.0035833255945079564
+    },
+    "reg_x_rep": {
+      "z": -0.48010668066759304,
+      "p_one_sided": 0.5706429357064293,
+      "eta_squared": 8.157056354872497e-05
+    },
+    "three_way_on_ctx": {
+      "difference": -0.11848499257329317,
+      "ci95": [
+        -0.24640101021731087,
+        -0.006645965838653348
+      ]
+    },
+    "verdict": "(A) three-way interaction established"
+  },
+  "qwen3-8b": {
+    "n": 3456,
+    "cells": {
+      "Rspoken|Apresent|Sabsent": {
+        "n": 432,
+        "ctx_eta2": 0.11058457544227747
+      },
+      "Rspoken|Apresent|Spresent": {
+        "n": 432,
+        "ctx_eta2": 0.022548282958620765
+      },
+      "Rspoken|Aabsent|Sabsent": {
+        "n": 432,
+        "ctx_eta2": 0.12410331864928632
+      },
+      "Rspoken|Aabsent|Spresent": {
+        "n": 432,
+        "ctx_eta2": 0.021705805552730835
+      },
+      "Rnote|Apresent|Sabsent": {
+        "n": 432,
+        "ctx_eta2": 0.12083550611885914
+      },
+      "Rnote|Apresent|Spresent": {
+        "n": 432,
+        "ctx_eta2": 0.011929787559506978
+      },
+      "Rnote|Aabsent|Sabsent": {
+        "n": 432,
+        "ctx_eta2": 0.062121656894109596
+      },
+      "Rnote|Aabsent|Spresent": {
+        "n": 432,
+        "ctx_eta2": 0.01804027475435237
+      }
+    },
+    "aud_x_reg": {
+      "z": 3.2180823931790004,
+      "p_one_sided": 0.0188981101889811,
+      "eta_squared": 0.0016049652456356684
+    },
+    "aud_x_rep": {
+      "z": 11.53129202578236,
+      "p_one_sided": 9.999000099990002e-05,
+      "eta_squared": 0.0042973839156101035
+    },
+    "reg_x_rep": {
+      "z": 0.5835254662703808,
+      "p_one_sided": 0.17818218178182182,
+      "eta_squared": 0.0004627882769458554
+    },
+    "three_way_on_ctx": {
+      "difference": 0.08191688984109191,
+      "ci95": [
+        -0.07981573201001477,
+        0.22295287979799985
+      ]
+    },
+    "verdict": "(B) two-way only: ['aud_x_reg', 'aud_x_rep']"
+  },
+  "phi-4": {
+    "n": 3456,
+    "cells": {
+      "Rspoken|Apresent|Sabsent": {
+        "n": 432,
+        "ctx_eta2": 0.13317954257651335
+      },
+      "Rspoken|Apresent|Spresent": {
+        "n": 432,
+        "ctx_eta2": 0.06484912816218096
+      },
+      "Rspoken|Aabsent|Sabsent": {
+        "n": 432,
+        "ctx_eta2": 0.133581694389657
+      },
+      "Rspoken|Aabsent|Spresent": {
+        "n": 432,
+        "ctx_eta2": 0.09798787941887804
+      },
+      "Rnote|Apresent|Sabsent": {
+        "n": 432,
+        "ctx_eta2": 0.0460488342172734
+      },
+      "Rnote|Apresent|Spresent": {
+        "n": 432,
+        "ctx_eta2": 0.01800811958288615
+      },
+      "Rnote|Aabsent|Sabsent": {
+        "n": 432,
+        "ctx_eta2": 0.15627672503980747
+      },
+      "Rnote|Aabsent|Spresent": {
+        "n": 432,
+        "ctx_eta2": 0.031590913216314825
+      }
+    },
+    "aud_x_reg": {
+      "z": 13.639109055220013,
+      "p_one_sided": 0.00019998000199980003,
+      "eta_squared": 0.005825518662425326
+    },
+    "aud_x_rep": {
+      "z": 11.332114364380182,
+      "p_one_sided": 9.999000099990002e-05,
+      "eta_squared": 0.004344357525386201
+    },
+    "reg_x_rep": {
+      "z": 5.224207856663154,
+      "p_one_sided": 0.0036996300369963003,
+      "eta_squared": 0.0021980831193888963
+    },
+    "three_way_on_ctx": {
+      "difference": -0.11532994109206521,
+      "ci95": [
+        -0.2949329519844353,
+        0.0465185403080217
+      ]
+    },
+    "verdict": "(B) two-way only: ['aud_x_reg', 'aud_x_rep', 'reg_x_rep']"
+  },
+  "olmo2-7b": {
+    "n": 3456,
+    "cells": {
+      "Rspoken|Apresent|Sabsent": {
+        "n": 432,
+        "ctx_eta2": 0.06956430227473724
+      },
+      "Rspoken|Apresent|Spresent": {
+        "n": 432,
+        "ctx_eta2": 0.0137082310976752
+      },
+      "Rspoken|Aabsent|Sabsent": {
+        "n": 432,
+        "ctx_eta2": 0.15099442834952545
+      },
+      "Rspoken|Aabsent|Spresent": {
+        "n": 432,
+        "ctx_eta2": 0.03267910421353155
+      },
+      "Rnote|Apresent|Sabsent": {
+        "n": 432,
+        "ctx_eta2": 0.15631019471431093
+      },
+      "Rnote|Apresent|Spresent": {
+        "n": 432,
+        "ctx_eta2": 0.013627729628701487
+      },
+      "Rnote|Aabsent|Sabsent": {
+        "n": 432,
+        "ctx_eta2": 0.08711034606939665
+      },
+      "Rnote|Aabsent|Spresent": {
+        "n": 432,
+        "ctx_eta2": 0.008040647220479777
+      }
+    },
+    "aud_x_reg": {
+      "z": -0.4497274978011244,
+      "p_one_sided": 0.5420457954204579,
+      "eta_squared": 0.00010161615483443469
+    },
+    "aud_x_rep": {
+      "z": 2.3052227187800476,
+      "p_one_sided": 0.038396160383961604,
+      "eta_squared": 0.001112687124847092
+    },
+    "reg_x_rep": {
+      "z": 0.016396132266876893,
+      "p_one_sided": 0.3114688531146885,
+      "eta_squared": 0.0002719613990414756
+    },
+    "three_way_on_ctx": {
+      "difference": 0.12301827702419989,
+      "ci95": [
+        0.0031346515132983353,
+        0.21865269503098764
+      ]
+    },
+    "verdict": "(A) three-way interaction established"
+  }
+}

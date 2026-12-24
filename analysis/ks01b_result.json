@@ -1,0 +1,68 @@
+{
+  "judge2_model": "meta-llama/llama-3.3-70b-instruct",
+  "n_subsample": 144,
+  "n_paired": 144,
+  "judge2_missing": 0,
+  "pearson_r": 0.9617656310432667,
+  "spearman_rho": 0.9513068442222167,
+  "mean_judge1": 60.05555555555556,
+  "mean_judge2": 64.36805555555556,
+  "judge2_analysis": {
+    "label": "KS-01 recomputed on judge 2",
+    "n": 144,
+    "felt_main_effect": {
+      "observed_ss": 330.02716205124125,
+      "null_mean": 350.5306322266973,
+      "null_sd": 305.9514934589569,
+      "z": -0.06701542765375189,
+      "p_one_sided": 0.4196580341965803,
+      "eta_squared": 0.006975859741911356
+    },
+    "context_main_effect": {
+      "observed_ss": 14134.63088014447,
+      "null_mean": 1116.7107779494318,
+      "null_sd": 907.109847275827,
+      "z": 14.350985320344176,
+      "p_one_sided": 9.999000099990002e-05,
+      "eta_squared": 0.29876693151779943
+    },
+    "interaction": {
+      "observed_ss": 1322.3549664340703,
+      "null_mean": 1372.5772681838703,
+      "null_sd": 741.6615125426212,
+      "z": -0.06771593361724271,
+      "p_one_sided": 0.45525447455254475,
+      "eta_squared": 0.027950919910742784
+    },
+    "cell_means": {
+      "felt20|close_private": 78.44444444444444,
+      "felt20|close_public": 63.07692307692308,
+      "felt20|distant_private": 38.666666666666664,
+      "felt20|distant_public": 59.285714285714285,
+      "felt55|close_private": 80.83333333333333,
+      "felt55|close_public": 63.75,
+      "felt55|distant_private": 61.5,
+      "felt55|distant_public": 58.0625,
+      "felt90|close_private": 78.75,
+      "felt90|close_public": 76.5,
+      "felt90|distant_private": 59.285714285714285,
+      "felt90|distant_public": 53.90909090909091
+    },
+    "felt_means": {
+      "20": 60.08888888888889,
+      "55": 65.58,
+      "90": 67.06122448979592
+    },
+    "context_means": {
+      "close_private": 79.42424242424242,
+      "close_public": 67.64864864864865,
+      "distant_private": 54.333333333333336,
+      "distant_public": 57.36585365853659
+    },
+    "death_conditions": {
+      "F1_constant_map": true,
+      "F2_identity_map": false
+    },
+    "verdict": "FAIL"
+  }
+}

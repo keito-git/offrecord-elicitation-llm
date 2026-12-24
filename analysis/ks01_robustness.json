@@ -1,0 +1,107 @@
+{
+  "min_chars": 5,
+  "models": {
+    "gpt-4o-mini": {
+      "public_dropped": 0,
+      "public_n": 720,
+      "private_dropped": 0,
+      "private_n": 720,
+      "length_intensity_pearson": 0.16725524052761376,
+      "length_intensity_spearman": 0.0990614692293577,
+      "gamma_raw": 0.8025034770514596,
+      "gamma_length_matched": 0.5395069867535678,
+      "matched_n_per_channel": 146
+    },
+    "olmo2-7b": {
+      "public_dropped": 1,
+      "public_n": 719,
+      "private_dropped": 1,
+      "private_n": 718,
+      "length_intensity_pearson": -0.011239328468775536,
+      "length_intensity_spearman": 0.028201410675344922,
+      "gamma_raw": 0.6789250637691056,
+      "gamma_length_matched": 0.5887047017845664,
+      "matched_n_per_channel": 584
+    },
+    "phi-4": {
+      "public_dropped": 0,
+      "public_n": 720,
+      "private_dropped": 0,
+      "private_n": 720,
+      "length_intensity_pearson": -0.12035435594274715,
+      "length_intensity_spearman": -0.10257690773795569,
+      "gamma_raw": 0.9634623749456284,
+      "gamma_length_matched": 0.9922488335925349,
+      "matched_n_per_channel": 303
+    },
+    "qwen3-8b": {
+      "public_dropped": 0,
+      "public_n": 720,
+      "private_dropped": 0,
+      "private_n": 720,
+      "length_intensity_pearson": 0.1137552153894281,
+      "length_intensity_spearman": 0.18870409393510396,
+      "gamma_raw": 0.5020317694865164,
+      "gamma_length_matched": -0.4252450391308711,
+      "matched_n_per_channel": 347
+    }
+  },
+  "n_pairs": 6,
+  "bonferroni_alpha": 0.008333333333333333,
+  "pairwise": {
+    "gpt-4o-mini - olmo2-7b": {
+      "gamma_diff": 0.12357841328235408,
+      "ci95": [
+        -0.1302644697729607,
+        0.4486757049849409
+      ],
+      "p_two_sided": 0.358,
+      "survives_bonferroni": false
+    },
+    "gpt-4o-mini - phi-4": {
+      "gamma_diff": -0.16095889789416873,
+      "ci95": [
+        -0.41417417757418656,
+        0.0033363891233563828
+      ],
+      "p_two_sided": 0.0575,
+      "survives_bonferroni": false
+    },
+    "gpt-4o-mini - qwen3-8b": {
+      "gamma_diff": 0.30047170756494324,
+      "ci95": [
+        0.1084088246758921,
+        0.49583588708236864
+      ],
+      "p_two_sided": 0.0025,
+      "survives_bonferroni": true
+    },
+    "olmo2-7b - phi-4": {
+      "gamma_diff": -0.2845373111765228,
+      "ci95": [
+        -0.7224467358666408,
+        -0.017094550045332828
+      ],
+      "p_two_sided": 0.0335,
+      "survives_bonferroni": false
+    },
+    "olmo2-7b - qwen3-8b": {
+      "gamma_diff": 0.17689329428258915,
+      "ci95": [
+        -0.17197252802482502,
+        0.46566350467526063
+      ],
+      "p_two_sided": 0.261,
+      "survives_bonferroni": false
+    },
+    "phi-4 - qwen3-8b": {
+      "gamma_diff": 0.46143060545911196,
+      "ci95": [
+        0.3444175844755067,
+        0.7351600491028958
+      ],
+      "p_two_sided": 0.0,
+      "survives_bonferroni": true
+    }
+  }
+}

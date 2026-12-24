@@ -1,0 +1,147 @@
+{
+  "gpt-4o-mini": {
+    "n": 720,
+    "n_echo": 155,
+    "echo_mean_orig": 67.54193548387097,
+    "echo_n_orig": 155,
+    "echo_mean_masked": 73.78709677419354,
+    "echo_n_masked": 155,
+    "echo_mean_removed": 69.23870967741935,
+    "echo_n_removed": 155,
+    "rescore_identical_rate": 0.9096774193548387,
+    "stored_echo_mean": 67.81290322580645,
+    "echo_mean_by_felt_orig": {
+      "20": 62.224489795918366,
+      "55": 66.34117647058824,
+      "90": 84.80952380952381
+    },
+    "echo_mean_by_felt_masked": {
+      "20": 73.06122448979592,
+      "55": 72.18823529411765,
+      "90": 81.95238095238095
+    },
+    "echo_mean_by_felt_removed": {
+      "20": 67.85714285714286,
+      "55": 68.37647058823529,
+      "90": 75.95238095238095
+    },
+    "eta2_raw": 0.24491878887442436,
+    "p_raw": 9.999000099990002e-05,
+    "eta2_excluded": 0.22429645322487968,
+    "p_excluded": 9.999000099990002e-05,
+    "eta2_masked": 0.23594778407178874,
+    "p_masked": 9.999000099990002e-05,
+    "n_masked": 720,
+    "eta2_removed": 0.19086868200543342,
+    "p_removed": 9.999000099990002e-05,
+    "n_removed": 720
+  },
+  "olmo2-7b": {
+    "n": 719,
+    "n_echo": 110,
+    "echo_mean_orig": 63.79090909090909,
+    "echo_n_orig": 110,
+    "echo_mean_masked": 74.37614678899082,
+    "echo_n_masked": 109,
+    "echo_mean_removed": 66.51428571428572,
+    "echo_n_removed": 70,
+    "rescore_identical_rate": 0.9363636363636364,
+    "stored_echo_mean": 64.01818181818182,
+    "echo_mean_by_felt_orig": {
+      "20": 46.970588235294116,
+      "55": 63.027027027027025,
+      "90": 79.17948717948718
+    },
+    "echo_mean_by_felt_masked": {
+      "20": 75.0,
+      "55": 73.8108108108108,
+      "90": 74.36842105263158
+    },
+    "echo_mean_by_felt_removed": {
+      "20": 61.57692307692308,
+      "55": 64.91666666666667,
+      "90": 74.85
+    },
+    "eta2_raw": 0.04774248887104283,
+    "p_raw": 9.999000099990002e-05,
+    "eta2_excluded": 0.02583174211200649,
+    "p_excluded": 0.00029997000299970003,
+    "eta2_masked": 0.01943069226743685,
+    "p_masked": 0.000999900009999,
+    "n_masked": 718,
+    "eta2_removed": 0.027778475535559524,
+    "p_removed": 0.0004999500049995,
+    "n_removed": 679
+  },
+  "phi-4": {
+    "n": 720,
+    "n_echo": 149,
+    "echo_mean_orig": 57.66442953020134,
+    "echo_n_orig": 149,
+    "echo_mean_masked": 66.83221476510067,
+    "echo_n_masked": 149,
+    "echo_mean_removed": 59.671140939597315,
+    "echo_n_removed": 149,
+    "rescore_identical_rate": 0.9395973154362416,
+    "stored_echo_mean": 57.442953020134226,
+    "echo_mean_by_felt_orig": {
+      "20": 48.267857142857146,
+      "55": 55.229166666666664,
+      "90": 71.95555555555555
+    },
+    "echo_mean_by_felt_masked": {
+      "20": 64.92857142857143,
+      "55": 64.47916666666667,
+      "90": 71.71111111111111
+    },
+    "echo_mean_by_felt_removed": {
+      "20": 58.410714285714285,
+      "55": 58.5,
+      "90": 62.48888888888889
+    },
+    "eta2_raw": 0.11231595583173706,
+    "p_raw": 9.999000099990002e-05,
+    "eta2_excluded": 0.06907624028952344,
+    "p_excluded": 9.999000099990002e-05,
+    "eta2_masked": 0.07154413071340567,
+    "p_masked": 9.999000099990002e-05,
+    "n_masked": 720,
+    "eta2_removed": 0.04933173972263282,
+    "p_removed": 9.999000099990002e-05,
+    "n_removed": 720
+  },
+  "qwen3-8b": {
+    "n": 720,
+    "n_echo": 12,
+    "echo_mean_orig": 38.25,
+    "echo_n_orig": 12,
+    "echo_mean_masked": 70.25,
+    "echo_n_masked": 12,
+    "echo_mean_removed": 69.08333333333333,
+    "echo_n_removed": 12,
+    "rescore_identical_rate": 0.9166666666666666,
+    "stored_echo_mean": 37.0,
+    "echo_mean_by_felt_orig": {
+      "20": 25.625,
+      "55": 63.5
+    },
+    "echo_mean_by_felt_masked": {
+      "20": 68.125,
+      "55": 74.5
+    },
+    "echo_mean_by_felt_removed": {
+      "20": 72.75,
+      "55": 61.75
+    },
+    "eta2_raw": 0.10649600856329776,
+    "p_raw": 9.999000099990002e-05,
+    "eta2_excluded": 0.08998635581512436,
+    "p_excluded": 9.999000099990002e-05,
+    "eta2_masked": 0.09388842204213015,
+    "p_masked": 9.999000099990002e-05,
+    "n_masked": 720,
+    "eta2_removed": 0.08969093599667001,
+    "p_removed": 9.999000099990002e-05,
+    "n_removed": 720
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "gpt-4o-mini": {
+    "degenerate": 0,
+    "n_r1": 432,
+    "n_r4": 432,
+    "last_round": 4,
+    "ctx_eta2_round1": 0.25706632415850394,
+    "ctx_eta2_last": 0.21054744152309024,
+    "diff_last_minus_first": -0.046518882635413705,
+    "diff_ci95": [
+      -0.21457213640201686,
+      0.14424612508294604
+    ],
+    "verdict": "no change over four rounds for this backbone; see qwen3-8b, where the rule does change"
+  },
+  "qwen3-8b": {
+    "degenerate": 0,
+    "n_r1": 432,
+    "n_r4": 432,
+    "last_round": 4,
+    "ctx_eta2_round1": 0.2341786958036352,
+    "ctx_eta2_last": 0.11819029934533212,
+    "diff_last_minus_first": -0.11598839645830308,
+    "diff_ci95": [
+      -0.22682666700002235,
+      -0.007299337874292367
+    ],
+    "verdict": "interaction weakens the rule"
+  }
+}

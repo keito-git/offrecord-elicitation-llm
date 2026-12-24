@@ -1,0 +1,48 @@
+{
+  "n_sim": 60,
+  "B_perm": 400,
+  "alpha": 0.05,
+  "false_positive_rate": {
+    "felt": 0.03333333333333333,
+    "context": 0.06666666666666667,
+    "interaction": 0.06666666666666667
+  },
+  "felt_power_curve": [
+    {
+      "felt_beta": 0.0,
+      "mean_eta_squared": 0.001996448288182377,
+      "power_pass_registered_criterion": 0.0
+    },
+    {
+      "felt_beta": 0.05,
+      "mean_eta_squared": 0.004568621951078399,
+      "power_pass_registered_criterion": 0.08333333333333333
+    },
+    {
+      "felt_beta": 0.1,
+      "mean_eta_squared": 0.014012412811534296,
+      "power_pass_registered_criterion": 0.7166666666666667
+    },
+    {
+      "felt_beta": 0.15,
+      "mean_eta_squared": 0.029942997757473236,
+      "power_pass_registered_criterion": 0.9833333333333333
+    },
+    {
+      "felt_beta": 0.2,
+      "mean_eta_squared": 0.05173559310527343,
+      "power_pass_registered_criterion": 1.0
+    },
+    {
+      "felt_beta": 0.3,
+      "mean_eta_squared": 0.10957090501215583,
+      "power_pass_registered_criterion": 1.0
+    },
+    {
+      "felt_beta": 0.5,
+      "mean_eta_squared": 0.2562406466113036,
+      "power_pass_registered_criterion": 1.0
+    }
+  ],
+  "min_detectable_felt_eta2_at_80pct": 0.029942997757473236
+}

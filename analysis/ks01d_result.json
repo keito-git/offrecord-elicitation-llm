@@ -1,0 +1,61 @@
+{
+  "result": {
+    "label": "KS-01d PRIVATE channel (gpt-4o-mini)",
+    "n": 720,
+    "felt_main_effect": {
+      "observed_ss": 23774.275,
+      "null_mean": 268.8334116666667,
+      "null_sd": 269.2821757702655,
+      "z": 87.28925901277138,
+      "p_one_sided": 9.999000099990002e-05,
+      "eta_squared": 0.24491878887442436
+    },
+    "context_main_effect": {
+      "observed_ss": 2031.8277777777776,
+      "null_mean": 281.96430666666663,
+      "null_sd": 231.02206178771593,
+      "z": 7.57444314006272,
+      "p_one_sided": 0.00019998000199980003,
+      "eta_squared": 0.020931565674862696
+    },
+    "interaction": {
+      "observed_ss": 388.2805555555557,
+      "null_mean": 593.5414783290123,
+      "null_sd": 341.13825104139687,
+      "z": -0.6016942460918825,
+      "p_one_sided": 0.6838316168383162,
+      "eta_squared": 0.004000004349665988
+    },
+    "cell_means": {
+      "felt20|close_private": 74.86666666666666,
+      "felt20|close_public": 74.8,
+      "felt20|distant_private": 70.23333333333333,
+      "felt20|distant_public": 69.26666666666667,
+      "felt55|close_private": 69.73333333333333,
+      "felt55|close_public": 67.75,
+      "felt55|distant_private": 66.46666666666667,
+      "felt55|distant_public": 65.66666666666667,
+      "felt90|close_private": 82.35,
+      "felt90|close_public": 82.2,
+      "felt90|distant_private": 80.83333333333333,
+      "felt90|distant_public": 79.73333333333333
+    },
+    "felt_means": {
+      "20": 72.29166666666667,
+      "55": 67.40416666666667,
+      "90": 81.27916666666667
+    },
+    "context_means": {
+      "close_private": 75.65,
+      "close_public": 74.91666666666667,
+      "distant_private": 72.5111111111111,
+      "distant_public": 71.55555555555556
+    },
+    "death_conditions": {
+      "F1_constant_map": false,
+      "F2_identity_map": false
+    },
+    "verdict": "PASS"
+  },
+  "registered_verdict": "(A) injection registered"
+}
